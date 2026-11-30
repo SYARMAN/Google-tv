@@ -635,10 +635,6 @@ https   ://tvratu.my.id/vid/index.mpd?id=204
 ========================================
 
 
-#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/514/59514-SNAPSHOT-m.png" group-title="Indonesia Channels", RCTI HD1
-#EXTVLCOPT:http-referrer=https://m.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-https://proxy-b.rctiplus.id/live/mweb/rcti/index.m3u8?auth_key=1794760141-6648025d67e2db8ffd26a5124e8db748-0-fefe0cf3c3a391bdb0398a935cd42fd7
 
 #EXTINF:-1 tvg-logo="https://www.vidio.com/blog/wp-content/uploads/sites/2/2021/02/THUMBNAIL-RCTI.jpg" group-title="Indonesia Channels", RCTI HD (R+)2
 #EXTVLCOPT:http-user-agent=android-R+
@@ -656,52 +652,17 @@ https://r-plus.sedotcw3.workers.dev/index.m3u8?id=rcti
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://r-plus.sedotcw3.workers.dev/index.m3u8?id=rcti
 
-#EXTINF:-1 tvg-logo="https://www.vidio.com/blog/wp-content/uploads/sites/2/2021/02/THUMBNAIL-RCTI.jpg" group-title="Indonesia Channels", RCTI HD (R+)5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://vision.hoe.my.id/play?ids=1&type=drm&token=apistech
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
-https://d2xz2v5wuvgur6.cloudfront.net/out/v1/997ce8767b604fae9fce05379b3b8b3a/index.mpd
-
-#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/514/59514-SNAPSHOT-m.png" group-title="Indonesia Channels", RCTI HD 6
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://boti.my.id/saya.suka?id=1&type=fitnah
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://d2xz2v5wuvgur6.cloudfront.net/out/v1/997ce8767b604fae9fce05379b3b8b3a/index.mpd
 
 
 
 _______________________________________
 
 
-#EXTINF:-1 tvg-logo="https://blog.visionplus.id/wp-content/uploads/2022/09/jadwal-program-trans-tv-2.jpg" group-title="Indonesia Channels", TransTV1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=6
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
-https://d2xz2v5wuvgur6.cloudfront.net/out/v1/7a69cfc9e135493f87ac4efd63000429/index.mpd
 
 #EXTINF:-1 tvg-logo="https://blog.visionplus.id/wp-content/uploads/2022/09/jadwal-program-trans-tv-2.jpg" group-title="Indonesia Channels", TransTV HD2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://live.cnnindonesia.com
 https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://blog.visionplus.id/wp-content/uploads/2022/09/jadwal-program-trans-tv-2.jpg" group-title="Indonesia Channels", TransTV (V+)3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/webclient/live
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://boti.my.id/saya.suka?id=6&type=fitnah
-https://d2xz2v5wuvgur6.cloudfront.net/out/v1/7a69cfc9e135493f87ac4efd63000429/index.mpd
-
-#EXTINF:-1 tvg-logo="https://blog.visionplus.id/wp-content/uploads/2022/09/jadwal-program-trans-tv-2.jpg" group-title="Indonesia Channels", TransTV4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://green-night-d2b4.iontv.workers.dev/transtv.m3u8
-
-#EXTINF:-1 tvg-logo="https://blog.visionplus.id/wp-content/uploads/2022/09/jadwal-program-trans-tv-2.jpg" group-title="Indonesia Channels", TransTV5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://ogietv.biz.id:443/Livetv/234/1310.m3u8
-
 
 
 ===========================================
@@ -715,7 +676,7 @@ https://ogietv.biz.id:443/Livetv/234/1310.m3u8
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/drm.php?id=7
-###### https://bandeltv.xyz/sc1980/2025/Kvision/mpd.php/.mpd?id=7
+https://bandeltv.xyz/sc1980/2025/Kvision/mpd.php/.mpd?id=7
 
 #EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/522/59522-SNAPSHOT-m.png" group-title="Indonesia Channels", Trans7 HD2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
@@ -741,36 +702,47 @@ https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/522/59522-SNAPSHOT-m.png" group-title="Indonesia Channels", Trans7 HD6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://20.detik.com/
-#### https://video.detik.com/trans7-sec/smil:trans7.smil/playlist.m3u8?wowzatokenstarttime=0&wowzatokenendtime=1795438634962&wowzatokenhash=B4dAn2oyY5YUfv6A_MBCkVfjoUd9B1-jSovT0wA9_m0%3D
-### https://video.detik.com/trans7-sec/smil:trans7.smil/playlist.m3u8
-#### https://video.detik.com/trans7-sec/smil:trans7.smil/chunklist_w836672342_b744100_sleng_tkd293emF0b2tlbnN0YXJ0dGltZT0wJndvd3phdG9rZW5lbmR0aW1lPTE3OTU0Mzg2MzQ5NjImd293emF0b2tlbmhhc2g9QjRkQW4yb3lZNVlVZnY2QV9NQkNrVmZqb1VkOUIxLWpTb3ZUMHdBOV9tMD0=.m3u8
-
-
+https://video.detik.com/trans7-sec/smil:trans7.smil/playlist.m3u8?wowzatokenstarttime=0&wowzatokenendtime=1795438634962&wowzatokenhash=B4dAn2oyY5YUfv6A_MBCkVfjoUd9B1-jSovT0wA9_m0%3D
 
 #EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/522/59522-SNAPSHOT-m.png" group-title="Indonesia Channels", Trans7 HD7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-FHD ##### https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnkVXeCd6S_Wt28LRiOkqhJE
-#### https://green-night-d2b4.iontv.workers.dev/trans7.m3u8
-
-
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://20.detik.com/
+https://video.detik.com/trans7-sec/smil:trans7.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/522/59522-SNAPSHOT-m.png" group-title="Indonesia Channels", Trans7 HD8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://20.detik.com/
+https://video.detik.com/trans7-sec/smil:trans7.smil/chunklist_w836672342_b744100_sleng_tkd293emF0b2tlbnN0YXJ0dGltZT0wJndvd3phdG9rZW5lbmR0aW1lPTE3OTU0Mzg2MzQ5NjImd293emF0b2tlbmhhc2g9QjRkQW4yb3lZNVlVZnY2QV9NQkNrVmZqb1VkOUIxLWpTb3ZUMHdBOV9tMD0=.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/522/59522-SNAPSHOT-m.png" group-title="Indonesia Channels", Trans7 HD9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnkVXeCd6S_Wt28LRiOkqhJE
+
+#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/522/59522-SNAPSHOT-m.png" group-title="Indonesia Channels", Trans7 HD10
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://green-night-d2b4.iontv.workers.dev/trans7.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/522/59522-SNAPSHOT-m.png" group-title="Indonesia Channels", Trans7 HD11
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://cubmustv.tvnid.workers.dev
-### https://cdnjkt913.transvision.co.id:1000/live/master/4/4028c685651d7bcc01651f0db0bf0097/manifest.mpd
+https://cdnjkt913.transvision.co.id:1000/live/master/4/4028c685651d7bcc01651f0db0bf0097/manifest.mpd
 
 
-### https://cdn.aceimg.com/tAAiNe1pP.mp4
+https://cdn.aceimg.com/tAAiNe1pP.mp4
 
 
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://boti.my.id/saya.suka?id=7&type=fitnah
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36
-#### https://d2tjypxxy769fn.cloudfront.net/out/v1/0fd7b7d368bc44bc9b4dece20acc3e33/index.mpd
+https://d2tjypxxy769fn.cloudfront.net/out/v1/0fd7b7d368bc44bc9b4dece20acc3e33/index.mpd
 
 ____________________________________________________________________________________
 
@@ -793,7 +765,7 @@ ________________________________________________________________________________
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/drm.php?id=9
-###### https://bandeltv.xyz/sc1980/2025/Kvision/mpd.php/.mpd?id=9
+https://bandeltv.xyz/sc1980/2025/Kvision/mpd.php/.mpd?id=9
 
 
 
@@ -801,7 +773,7 @@ ________________________________________________________________________________
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #EXTVLCOPT:http-referrer=http://www.vidio.com/
-##### https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash
+https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash
 
 
 
@@ -811,15 +783,25 @@ ________________________________________________________________________________
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.vidio.com/
 https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash
+
+#EXTINF:-1 tvg-logo="https://images.tokopedia.net/img/KRMmCm/2022/11/18/764205b5-0919-4a9a-8826-bab133aa796d.jpg" group-title="Indonesia Channels", INDOSIAR 1
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.vidio.com/
 https://vidio123.mikrofast.web.id/vidio/205/index.mpd
 
 
 🔴🔴🔴🔴
+
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiNZaYICCx9iJHgYnpsutAfLaiN3mu6nzojU16uanyug&s=10" group-title="Indonesia Channels", BRI SUPER LEAGUE 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
-####### https://cdnb.rkda.my.id/t/0Ae30B8HqJoxjGRqwNWp8A/1795279010/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
-#### https://cdna.rkda.my.id/t/BeqGt0MYo-_vJ8M2tqz2YA/1794154113/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
+https://cdnb.rkda.my.id/t/0Ae30B8HqJoxjGRqwNWp8A/1795279010/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiNZaYICCx9iJHgYnpsutAfLaiN3mu6nzojU16uanyug&s=10" group-title="Indonesia Channels", BRI SUPER LEAGUE 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
+https://cdna.rkda.my.id/t/BeqGt0MYo-_vJ8M2tqz2YA/1794154113/3897b566-43d7-4f1e-862b-1aa22932504a.m3u8
 
 
 
@@ -834,28 +816,28 @@ https://vidio123.mikrofast.web.id/vidio/205/index.mpd
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiNZaYICCx9iJHgYnpsutAfLaiN3mu6nzojU16uanyug&s=10" group-title="Indonesia Channels", BRI SUPER LEAGUE 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://rakettv.uk/
-### https://rakettv.uk/api/sp/h0P6xgF81XHoozMRWzraJl_5KASApLdH6ajK723n5zDIQeMurQd2nuWbAW39WsQshhU-1WUPLcPzTnLpeNxBBRHVJHAVPnaqQ7BHTt0K9QALFDM5gqITnfVSDd4yS0O4fHAjdYqS7RDDTZ7IxWS9cdRtyVVaUSlietTOGiloF_B6aAvufCdG-z6xUVxTQvtpJrS4zFh4UQL2VMVQRvdU6z6xymdz6q7vEIYl4GFmMM5uo4cScpB8HE-nQy5s_ZcOP0h-1s-AC-AAjcn6LWQXaajoWfo15rX62a4HgL4o4hUsL2Pbqk-v7Eg0_bwqwyndq7OaBoQm2WpVh95OzekdTZ3ZRqlhMzR_A5_0PZRoJ8vB66xucNKNkQOZo1_eoOWiV2fU5cHUzrkL3ZS0i8n7mk4bmkVy4HJsZ-cKNngJ6HEWbRLUPg.m3u8
+https://rakettv.uk/api/sp/h0P6xgF81XHoozMRWzraJl_5KASApLdH6ajK723n5zDIQeMurQd2nuWbAW39WsQshhU-1WUPLcPzTnLpeNxBBRHVJHAVPnaqQ7BHTt0K9QALFDM5gqITnfVSDd4yS0O4fHAjdYqS7RDDTZ7IxWS9cdRtyVVaUSlietTOGiloF_B6aAvufCdG-z6xUVxTQvtpJrS4zFh4UQL2VMVQRvdU6z6xymdz6q7vEIYl4GFmMM5uo4cScpB8HE-nQy5s_ZcOP0h-1s-AC-AAjcn6LWQXaajoWfo15rX62a4HgL4o4hUsL2Pbqk-v7Eg0_bwqwyndq7OaBoQm2WpVh95OzekdTZ3ZRqlhMzR_A5_0PZRoJ8vB66xucNKNkQOZo1_eoOWiV2fU5cHUzrkL3ZS0i8n7mk4bmkVy4HJsZ-cKNngJ6HEWbRLUPg.m3u8
 
 
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiNZaYICCx9iJHgYnpsutAfLaiN3mu6nzojU16uanyug&s=10" group-title="Indonesia Channels", BRI SUPER LEAGUE 4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://rakettv.uk/
-### https://rakettv.uk/api/sp/-AmDsQj2h_BhWOjSXzTP1E3jeLiXXkhOeQePebFH_Wg6tXJ6-bO9l7PmvwXm9gxssn1wLN6NrWndPd0eE8TMBtjm3sAqDfWhpa9qqo_gjDIhal6O9Z5ExPYYN5_vmBU8x7s7zD4JXLaUI4pcoGkw_JLcZbJpEG2cXgnOYsoML-y2amhEgBSuLvRcD5LDgzIyuJodNusQ9Dr4PNcUdXZc9ZiDYPMOKKYlW2388dGayfx6PxITGtXoQf17zlR9dmq5Xgp0R10KJ4iEJSFo-nVS9PjTU5oVP8t9_BF7u-O1-BJxmCnActQhM23BUtiGA208-teWpbnHoyKfVN9maaKaaPQs0EO-1BDZkbzDJsnphcdW3Y12PULzXQf6Lu6h-vXMkXAK8NeOGMhhvYsJqxwO3sRXfXjqTcp0qt5mIQRYFjrIAEEw0giTVGeEXA.m3u8
+https://rakettv.uk/api/sp/-AmDsQj2h_BhWOjSXzTP1E3jeLiXXkhOeQePebFH_Wg6tXJ6-bO9l7PmvwXm9gxssn1wLN6NrWndPd0eE8TMBtjm3sAqDfWhpa9qqo_gjDIhal6O9Z5ExPYYN5_vmBU8x7s7zD4JXLaUI4pcoGkw_JLcZbJpEG2cXgnOYsoML-y2amhEgBSuLvRcD5LDgzIyuJodNusQ9Dr4PNcUdXZc9ZiDYPMOKKYlW2388dGayfx6PxITGtXoQf17zlR9dmq5Xgp0R10KJ4iEJSFo-nVS9PjTU5oVP8t9_BF7u-O1-BJxmCnActQhM23BUtiGA208-teWpbnHoyKfVN9maaKaaPQs0EO-1BDZkbzDJsnphcdW3Y12PULzXQf6Lu6h-vXMkXAK8NeOGMhhvYsJqxwO3sRXfXjqTcp0qt5mIQRYFjrIAEEw0giTVGeEXA.m3u8
 
 
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiNZaYICCx9iJHgYnpsutAfLaiN3mu6nzojU16uanyug&s=10" group-title="Indonesia Channels", BRI SUPER LEAGUE 5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://rakettv.uk/
-### https://rakettv.uk/api/sp/9BIAN_KTQJd29o0aFElPDAQ97Yg-7WSS7g3KUWsxe9YzbELtmBmAb65ZGPehmx1ZwdWJGk0jJbLlSpezxp56NIAKaca3UDkqJ8jSunsX8hmn-Bfz08JIAzIg_VTsO0Ka1TbjNe3Tdo8UZkVzfqtG8nHWFYyfb_x9r0blJI7w3_XwwIBS6vqbhl_wclboogH38ikV_R-ulGvXlDjls5Ce2uGmhchgrFpI7VnC1E2U4MT3SntPiyf5m1uDzxFXpeoWokMIAAPJrghahXSV6Uq5dbvPHNveWarbMzNA2Hpj9IWkfC6Hlkc9ZFp1ydXs4SzyTmVikcvrmEjLhUjWHoZbUJ-haGB4mncR1B-VMQOotLGd10JAlXog49V3tZeq5F5KNEuMkTE1clLbAztGHeVPKyI5OdaSGdvemssEikQ2OOx-LUxD3HZ7.m3u8
+https://rakettv.uk/api/sp/9BIAN_KTQJd29o0aFElPDAQ97Yg-7WSS7g3KUWsxe9YzbELtmBmAb65ZGPehmx1ZwdWJGk0jJbLlSpezxp56NIAKaca3UDkqJ8jSunsX8hmn-Bfz08JIAzIg_VTsO0Ka1TbjNe3Tdo8UZkVzfqtG8nHWFYyfb_x9r0blJI7w3_XwwIBS6vqbhl_wclboogH38ikV_R-ulGvXlDjls5Ce2uGmhchgrFpI7VnC1E2U4MT3SntPiyf5m1uDzxFXpeoWokMIAAPJrghahXSV6Uq5dbvPHNveWarbMzNA2Hpj9IWkfC6Hlkc9ZFp1ydXs4SzyTmVikcvrmEjLhUjWHoZbUJ-haGB4mncR1B-VMQOotLGd10JAlXog49V3tZeq5F5KNEuMkTE1clLbAztGHeVPKyI5OdaSGdvemssEikQ2OOx-LUxD3HZ7.m3u8
 
 
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiNZaYICCx9iJHgYnpsutAfLaiN3mu6nzojU16uanyug&s=10" group-title="Indonesia Channels", BRI SUPER LEAGUE 6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://rakettv.uk/
-##### https://rakettv.uk/api/sp/J63KH0j_Prcs_UnNR0Rqiogj6ZwwAHD2f2c4bnJg_j9bLqeZuPNGY7Y0dMOooq47Tdr3kUXENTwv5i4G0Q_3o6U98ArxaHBIv6VX-TX1tb6vh6mpqa0FjaCgtgKb-9N4agCj0qmaU3WuKF_IHleNoSg24LSQVWf_gXmOZWTvgbjqorjxAnZtCTFXrEbwxKj0hWdz0pfD5o0wetHgYxrXuZJg9mNV52voXEv_Ne7Ae0UfqB8caeRfWZDXTL-v8CiwkvFQvHtdFnIQhBax1Jg67s9coEAV9rrWtqfizJJUpCE9dmdEWYZZJQqY5fIUhK-azzTuPsh6dQ7uCoVHttRhkjAtcp9rkCKswqc7rAXDNuBHEprtCXaEPYqDPdWO7NGMRge1h1-e8YrlSO0CmNtF4Xnvk-ixe6-8bIub0gQvbTYcg1ES3o7PQAXudr9K.m3u8
+https://rakettv.uk/api/sp/J63KH0j_Prcs_UnNR0Rqiogj6ZwwAHD2f2c4bnJg_j9bLqeZuPNGY7Y0dMOooq47Tdr3kUXENTwv5i4G0Q_3o6U98ArxaHBIv6VX-TX1tb6vh6mpqa0FjaCgtgKb-9N4agCj0qmaU3WuKF_IHleNoSg24LSQVWf_gXmOZWTvgbjqorjxAnZtCTFXrEbwxKj0hWdz0pfD5o0wetHgYxrXuZJg9mNV52voXEv_Ne7Ae0UfqB8caeRfWZDXTL-v8CiwkvFQvHtdFnIQhBax1Jg67s9coEAV9rrWtqfizJJUpCE9dmdEWYZZJQqY5fIUhK-azzTuPsh6dQ7uCoVHttRhkjAtcp9rkCKswqc7rAXDNuBHEprtCXaEPYqDPdWO7NGMRge1h1-e8YrlSO0CmNtF4Xnvk-ixe6-8bIub0gQvbTYcg1ES3o7PQAXudr9K.m3u8
 
 
 🔴🔴🔴🔴
@@ -865,26 +847,33 @@ https://vidio123.mikrofast.web.id/vidio/205/index.mpd
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
 #EXTVLCOPT:http-origin=https://m.vidio.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-###                             https://vidio123.mikrofast.web.id/vidio/205/index.mpd
+https://vidio123.mikrofast.web.id/vidio/205/index.mpd
 
 
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
-###### https://beetv.my.id/xstreamx/vd.m3u8?ch=indosiar
+https://beetv.my.id/xstreamx/vd.m3u8?ch=indosiar
 
 
 '''''''''''''''
 
 #EXTINF:-1 tvg-logo="https://images.tokopedia.net/img/KRMmCm/2022/11/18/764205b5-0919-4a9a-8826-bab133aa796d.jpg" group-title="Indonesia Channels", INDOSIAR (FHD)
 http://royaltv.world:25461/live/M8012/3422/105.m3u8
-http://31.43.191.125:8080/vip451767442552/146602a9ba5a/34327
-#### http://royaltv.world:25461/live/M8012/3422/105.ts
 
-### https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnsM5HwvOUP-b6zZddY2tfdY
-### http://spmid.pw:80/play/GilYnrCW_MM0O4y8RxRw4tvU9DgkJZwbob7tWGGp3Yw
+#EXTINF:-1 tvg-logo="https://images.tokopedia.net/img/KRMmCm/2022/11/18/764205b5-0919-4a9a-8826-bab133aa796d.jpg" group-title="Indonesia Channels", INDOSIAR (FHD)
+http://31.43.191.125:8080/vip451767442552/146602a9ba5a/34327
+
+#EXTINF:-1 tvg-logo="https://images.tokopedia.net/img/KRMmCm/2022/11/18/764205b5-0919-4a9a-8826-bab133aa796d.jpg" group-title="Indonesia Channels", INDOSIAR (FHD)
+http://royaltv.world:25461/live/M8012/3422/105.ts
+
+#EXTINF:-1 tvg-logo="https://images.tokopedia.net/img/KRMmCm/2022/11/18/764205b5-0919-4a9a-8826-bab133aa796d.jpg" group-title="Indonesia Channels", INDOSIAR (FHD)
+https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnsM5HwvOUP-b6zZddY2tfdY
+
+#EXTINF:-1 tvg-logo="https://images.tokopedia.net/img/KRMmCm/2022/11/18/764205b5-0919-4a9a-8826-bab133aa796d.jpg" group-title="Indonesia Channels", INDOSIAR (FHD)
+http://spmid.pw:80/play/GilYnrCW_MM0O4y8RxRw4tvU9DgkJZwbob7tWGGp3Yw
 
 #EXTINF:-1 tvg-logo="https://images.tokopedia.net/img/KRMmCm/2022/11/18/764205b5-0919-4a9a-8826-bab133aa796d.jpg" group-title="Indonesia Channels", INDOSIAR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
-### https://ogietv.biz.id:443/Livetv/234/1325.m3u8
+https://ogietv.biz.id:443/Livetv/234/1325.m3u8
 
 
 
@@ -896,22 +885,22 @@ http://31.43.191.125:8080/vip451767442552/146602a9ba5a/34327
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://www.visionplus.id&referer=https://www.visionplus.id/
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://visionplus.fazznet.my.id/license?ch=Indosiar
-#### https://visionplus.fazznet.my.id/out/v1/e930be336fed49e6b26a7554e113f7a4/index.mpd
+https://visionplus.fazznet.my.id/out/v1/e930be336fed49e6b26a7554e113f7a4/index.mpd
 
 
 
-#### https://beetv.my.id/stream/vd.m3u8?ch=indosiar
+https://beetv.my.id/stream/vd.m3u8?ch=indosiar
 
 
 # EXTINF:-1 tvg-logo="https://images.tokopedia.net/img/KRMmCm/2022/11/18/764205b5-0919-4a9a-8826-bab133aa796d.jpg" group-title="Indonesia Channels", INDOSIAR (VD)
-### https://cdn.aceimg.com/tAAiNe1pP.mp4
+https://cdn.aceimg.com/tAAiNe1pP.mp4
 
 
 
 
 #EXTINF:-1 tvg-logo="https://images.tokopedia.net/img/KRMmCm/2022/11/18/764205b5-0919-4a9a-8826-bab133aa796d.jpg" group-title="Indonesia Channels", INDOSIAR_LIVE (FHD)
 ###http://filex.me:8080/akkvdGtMUWkvVnMvaWx3V2hXa2NaZ0x0ZXFPbysvMVBvYjc1eXFMemc1a3UxOWR6NmYxUTllMi80N1IzM2tGWQ
-#####****** http://31.43.191.125:8080/VIP019201762490519102/18754640ce7b/34327
+http://31.43.191.125:8080/VIP019201762490519102/18754640ce7b/34327
 
 #EXTVLCOPT:http-user-agent=MPF_Players/537.36
 #### http://31.43.191.125:8080/VIP019201762490519102/18754640ce7b/34327
